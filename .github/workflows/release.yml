@@ -50,7 +50,7 @@ jobs:
           cd dist
           sha256sum *.zip *.json > SHA256SUMS
       - name: Atestar proveniência do pacote
-        uses: actions/attest-build-provenance@78e6cbd37d0ac1a40113c04f2037dacf1ea3f12e # v4
+        uses: actions/attest-build-provenance@9d57eef8c06cd9d6b433effeeb7a6a77b3ff94ad # v4
         with:
           subject-path: dist/*.zip
       - name: Atestar SBOM
